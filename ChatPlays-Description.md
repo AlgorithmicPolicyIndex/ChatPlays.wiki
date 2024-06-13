@@ -14,6 +14,7 @@ it defaults to Offline.
 ![image](https://github.com/AlgorithmicPolicyIndex/ChatPlays/assets/60835424/43f8699d-d3f6-47f8-8ef5-87bcd565db10)  
 Note: I am thinking on maybe looking into creating a hook that pulls your Game category and if the controls already exists, it'll auto set.
 
+## Controls
 Using `!set (game)` will allow you to set your game.  
 ![image](https://github.com/AlgorithmicPolicyIndex/ChatPlays/assets/60835424/5b432f94-2780-4581-973c-817ed8734ecb)
 
