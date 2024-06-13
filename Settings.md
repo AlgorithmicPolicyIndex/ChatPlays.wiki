@@ -44,7 +44,7 @@ Your Settings are very important to making this overlay work in the first place.
 
 # Chat Colors
 Defines what colors are used for specific elements of the app.  
-**note**, inside the [style.css](frontend/style.css) you can edit more colors and options.
+**note**, inside the [style.css](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/frontend/style.css) you can edit more colors and options.
 
 # Discord RPC
 * `discordRPC`; Allow discord RPC code to run to set a custom playing status on Discord.
