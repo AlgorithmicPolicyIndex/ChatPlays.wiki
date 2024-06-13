@@ -1,0 +1,1 @@
+Chat Plays is a small Electron based app that allows you to have your own custom Chat Overlay and let Chat cause utter chaos.
