@@ -26,3 +26,19 @@ However, viewers only need `!start` with the game set, where users who use !star
 ![image](https://github.com/AlgorithmicPolicyIndex/ChatPlays/assets/60835424/05a1f1cd-bd77-45f5-a357-9fc522c18641)
 
 *I am looking into making notifications, such as follower, subscriber, etc.*
+
+## Customization
+You can edit all of your chat settings via the [settings.json](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/src/settings.json) OR you can edit other parts that are not exposed to the main file via your [css](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/frontend/style.css)  
+```css
+:root {
+	--list-font-size: 15px;
+	--message-font-size: 15px;
+	--channel-font-size: 13px;
+	--curgame-font-size: 20px;
+	--notifications-font-size: 30px;
+	--notifications-color: #e45649;
+	--bracket-color: #5f5f5f;
+	--background-color: #282c34;
+}
+/* There are more specific controls such as the margins and padding of different elements */
+```
