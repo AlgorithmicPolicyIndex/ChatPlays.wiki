@@ -6,6 +6,8 @@ Control files included with the code will give you a base to work with.
 
 However, this is all you will need.
 ```ts
+const { Key } = require("@nut-tree-fork/nut-js");
+const { getControls } = require("../ControlHandler");
 const Controls = {...};
 module.exports = {
 	name: "game name",
