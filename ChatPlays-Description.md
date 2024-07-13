@@ -15,6 +15,10 @@ it defaults to Offline.
 Note: I am thinking on maybe looking into creating a hook that pulls your Game category and if the controls already exists, it'll auto set.
 
 ## Controls
+`!theme (theme name)` will allow you to change your theme on the fly, HOWEVER, this will delete all messages and start fresh.  
+^ If you restart while streaming on YouTube, ALL previous messages will be loaded in. (looking into fixing this.)  
+This command is also requires the Theme folder, .JS and .CSS files to all have the same name and LOWERCASE, otherwise it will not work.
+
 Using `!set (game)` will allow you to set your game.  
 ![image](https://github.com/AlgorithmicPolicyIndex/ChatPlays/assets/60835424/5b432f94-2780-4581-973c-817ed8734ecb)
 
@@ -28,17 +32,33 @@ However, viewers only need `!start` with the game set, where users who use !star
 *I am looking into making notifications, such as follower, subscriber, etc.*
 
 ## Customization
-You can edit all of your chat settings via the [settings.json](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/src/settings.json) OR you can edit other parts that are not exposed to the main file via your [css](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/frontend/style.css)  
+ALL settings are inside your theme specific JSON now!  
+You can the default and WinXP themes inside the Frontend folder, with their own specific .CSS files!  
+This is the [default .CSS](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/frontend/theme/default/default.css)
 ```css
 :root {
-	--list-font-size: 15px;
-	--message-font-size: 15px;
-	--channel-font-size: 13px;
-	--curgame-font-size: 20px;
-	--notifications-font-size: 30px;
-	--notifications-color: #e45649;
+	--font-family: 'Cascadia Code NF';
+	--list-font-size: 17px;
+	
+	--message-font-size: 17px;
+	--message-color: #fafafa;
+	--channel-font-size: 15px;
+	--channel-color: #0997b3;
+	--curgame-font-size: 23px;
+	--curgame-color: #e45649;
+	--curgame-active-color: #c18401;
 	--bracket-color: #5f5f5f;
 	--background-color: #282c34;
+	--ping-color: #e5c07b;
+
+	--broadcaster-color: #e06c75;
+	--moderator-color: #0184bc;
+	--chatter-color: #c678dd;
+
+	--notifications-font-size: 30px;
+	--notifications-color: #e45649;
+	--notifications-bg-1: #383a42;
+	--notifications-bg-2: #535763;
 }
-/* There are more specific controls such as the margins and padding of different elements */
+/* There are more specific controls for different elements. If you believe it doesn't look good with your stream resolution. */
 ```
