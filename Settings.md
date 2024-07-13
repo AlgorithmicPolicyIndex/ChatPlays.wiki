@@ -2,23 +2,18 @@ Your Settings are very important to making this overlay work in the first place.
 
 ```json
 {
-	"streamer": "algorithmicpolicyindex",
-	"processTitle" : "ChatPlaysCMD",
-	"usingBunJs": false,
+	"universalName": "A NAME",
+	"twitch": "CHANNEL NAME",
+	"youtube": "CHANNEL ID",
+	"platform": "both",
+	"useChat": true,
 
-	"width": 555,
-	"height": 1025,
+	
+	"processTitle" : "ChatPlaysCMD",
+	"width": 650,
+	"height": 959,
 	"maxblobs": 10,
 	"maxhistory": 5,
-
-	"username": "#c678dd",
-	"moderator": "#0184bc",
-	"broadcaster": "#e06c75",
-	"ping": "#e5c07b",
-	"channel": "#0997b3",
-	"message": "#fafafa",
-	"currentGame": "#c18401",
-	"bracket": "#dcdfe4",
 
 	"discordRPC": false,
 	"RPCClientID": "",
@@ -32,19 +27,18 @@ Your Settings are very important to making this overlay work in the first place.
 ```
 
 # Main Settings
-* `Streamer`; Controls which channel the app will hook into and watch for messages.
+* `universalName`; Universal name used in place of Channel Name in certain areas, such as the WinXP theme.
+* `twitch`; Controls which channel the app will hook into and watch for messages.
   * However, this does not allow the bot to do anything other than see messages. It will not moderate or send messages in chat.
-* `processTitle`; The title of which the App will be changed to when launched, to make sure it matches your OBS scene.
-* `usingBunJs`; This will allow the use of [Bun.JS](bun.sh) functions **NEED TO IMPLEMENT FIRST.**
+* `youtube`; Your Channel ID, Use this article to [get it](https://support.google.com/youtube/answer/3250431?hl=en).
+* `platform`; Uses "TWITCH", "YOUTUBE" or "BOTH", it's straight forward. If you stream on Twitch, use TWITCH, if you stream on both, use BOTH.
+* `useChat`; Creates a Headless version of the application, that removes all features of Chat and uses commands only.
 
 # Chat Settings
 * `Width and Height`; These will set your window size, to match the selection of screen you use for chat.
 * `maxblobs`; Defines how many User Blobs can be seen in the window before deleted old ones.
+* `processTitle`; The title of which the App will be changed to when launched, to make sure it matches your OBS scene.
 * `maxhistory`; Defines how many messages are stored in one User blob before creating a new one.
-
-# Chat Colors
-Defines what colors are used for specific elements of the app.  
-**note**, inside the [style.css](https://github.com/AlgorithmicPolicyIndex/ChatPlays/blob/main/frontend/style.css) you can edit more colors and options.
 
 # Discord RPC
 * `discordRPC`; Allow discord RPC code to run to set a custom playing status on Discord.
