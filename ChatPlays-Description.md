@@ -17,7 +17,7 @@ Note: I am thinking on maybe looking into creating a hook that pulls your Game c
 ## Controls
 `!theme (theme name)` will allow you to change your theme on the fly, HOWEVER, this will delete all messages and start fresh.  
 ^ If you restart while streaming on YouTube, ALL previous messages will be loaded in. (looking into fixing this.)  
-This command is also requires the Theme folder, .JS and .CSS files to all have the same name and LOWERCASE, otherwise it will not work.
+This command also requires the Theme folder, .JS and .CSS files to all have the same name and LOWERCASE, otherwise it will not work.
 
 Using `!set (game)` will allow you to set your game.  
 ![image](https://github.com/AlgorithmicPolicyIndex/ChatPlays/assets/60835424/5b432f94-2780-4581-973c-817ed8734ecb)
