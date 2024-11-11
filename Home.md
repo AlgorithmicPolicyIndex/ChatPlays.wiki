@@ -3,4 +3,9 @@
 [Settings](https://github.com/AlgorithmicPolicyIndex/ChatPlays/wiki/Settings)  
 [Controls](https://github.com/AlgorithmicPolicyIndex/ChatPlays/wiki/ChatPlays-Controls) 
 
-![image](https://github.com/AlgorithmicPolicyIndex/ChatPlays/assets/60835424/00b25e90-d4be-425f-88ef-954908d6d1f1)
+Default Theme
+![image](https://github.com/user-attachments/assets/ab42a486-b494-40e1-a2af-6d2dd64ce3b9)
+
+WinXP Theme
+![image](https://github.com/user-attachments/assets/da2291a8-52a4-497a-bf12-f5d62862d44f)
+
