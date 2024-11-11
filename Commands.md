@@ -13,7 +13,7 @@ function brbHandler() {
 }
 ```
 
-# Enabler | `!plugin ./plugins/rainbowMessages.js` (Looking into make this only require the name of the plugin, instead of the relative path.)
+# Enabler | `!plugin rainbowmessages`
 This command will disable and enable plugins.  
 If the plugin is disabled, it will automatically enabled it. This also does the opposite, if the plugin is enabled, it will disable it.
 
