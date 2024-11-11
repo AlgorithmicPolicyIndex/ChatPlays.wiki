@@ -6,7 +6,7 @@ Messages, User differentiation, and Chat Plays.
 # User Blob
 The Display name of viewers in chat will be displayed in a purple color, while mods and broadcaster are Blue and Red as shown above.
 
-Messages consists of the User name, Channel and the message itself.  
+Messages consists of the User name, Platform and the message itself.  
 It also has the ability to have a message history, that stops the User blob from being spammed.  
 ![image](https://github.com/user-attachments/assets/105b7116-cda4-48e0-a71c-c031157137e6)
 
