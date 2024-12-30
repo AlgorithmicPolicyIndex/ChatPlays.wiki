@@ -10,7 +10,7 @@ Your Settings are very important to making this overlay work in the first place.
         "useChat": true,
         "useOtherEmotes": true,
         "usePopupEvents": false,
-        "OBSURL": "ws://(localhost or IP):(PORT)",
+        "OBSPORT": "(PORT)",
         "OBSPASS": "password",
         "monitor": 1,
         "popupW": 400,
@@ -50,11 +50,9 @@ Your Settings are very important to making this overlay work in the first place.
 * `usePopupEvents`; Allows the Electron app to create windows during the Twitch Subscription Event.
   * This will create new windows that are automatically create OBS Sources to track them. They are created in a grid, but in OBS they are positioned randomly.  
 ![image](https://github.com/user-attachments/assets/040f979e-51fe-4046-bed1-9b85dcc86561)  
-* `OBSURL`; The URL set inside OBS WebSocket.
-  * You can find your URL in OBS under `Tools --> OBS WebSocket Server Settings --> Show Connect Info`.
-  * Make sure to Enabled the WebSocket Server, set your port, if OBS is on the same computer as your OBS, you can use `localhost:port`
-  * Password is technically not required, but I'd prefer to use it.
-  * Ex: `ws://localhost:4873` or `ws://192.168.1.155:8372`
+* `OBSPORT`; The Port set inside OBS WebSocket.
+  * You can find your URL in OBS under `Tools --> OBS WebSocket Server Settings --> Server Port`.
+  * The OBS Password is entirely optional, but I would say you should use it. You can see if in "Show Connect Info" 
 * `Monitor`; This is your monitor index. Say you have 2 monitors, and you want your OBS popups to be on your 2nd monitor, 1 will select the second index in the displays array. 0 will be your main monitor. This is applicable to say 5 monitors, 4 will be your last, fifth monitor.
 * `popup w | h`; These are the height of your popup window, The default values here are the ones I tested with for my resolutions.
 
